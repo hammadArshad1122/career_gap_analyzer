@@ -1,0 +1,25 @@
+# Secrets and environment files
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Streamlit
+.streamlit/credentials.toml
+
+# Local database and generated outputs
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
